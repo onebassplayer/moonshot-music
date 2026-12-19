@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>David Oliver | Session Bassist &amp; Music Director | One Bass Player</title>
+<title>Moonshot Music | David Oliver, Session Bassist &amp; Music Director</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="David Oliver is a session bassist and music director in Silver Spring, MD. Booking conferences, worship services, recordings, and live events across the DC, Maryland, and Virginia area.">
 <link rel="canonical" href="https://onebassplayer.com/">
 <meta property="og:type" content="website">
@@ -14,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,500&family=Inter:wght@700;900&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,7 +55,12 @@
 
   /* Header */
   .header { padding: 56px 0 24px; text-align: center; }
-  .logo { width: 320px; max-width: 85%; height: auto; margin-bottom: 28px; }
+  .logo { display: inline-flex; flex-direction: column; align-items: flex-end; font-size: clamp(48px, 13vw, 84px); margin-bottom: 32px; color: var(--white); }
+  .logo-word { display: flex; align-items: baseline; line-height: 1; }
+  .lw-moon { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; letter-spacing: -0.02em; }
+  .lw-sh { font-family: 'Inter', sans-serif; font-weight: 900; letter-spacing: -0.045em; }
+  .lw-sh:first-of-type { margin-left: 0.03em; }
+  .logo-music { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 0.294em; letter-spacing: 0.32em; margin-right: -0.32em; margin-top: 0.2em; }
   .header h1 {
     font-family: 'Playfair Display', serif;
     font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 4px;
@@ -174,7 +180,10 @@
 <div class="page">
 
   <header class="header">
-    <img src="logo.jpg" alt="Moonshot Music &amp; Arts" class="logo" width="640" height="180">
+    <div class="logo" role="img" aria-label="Moonshot Music">
+      <div class="logo-word"><span class="lw-moon">moon</span><span class="lw-sh">sh</span><svg viewBox="0 0 200 220" aria-hidden="true" style="display: block; flex-shrink: 0; width: 0.735em; height: auto; margin: 0 0.015em -0.118em 0.03em; position: relative; top: 0.103em"><defs><clipPath id="pk"><path d="M100 198 C74 170 22 112 24 66 C26 34 56 22 100 22 C144 22 174 34 176 66 C178 112 126 170 100 198 Z"/></clipPath></defs><path d="M100 212 C70 180 8 114 10 62 C12 20 50 8 100 8 C150 8 188 20 190 62 C192 114 130 180 100 212 Z" fill="#fff"/><path d="M100 198 C74 170 22 112 24 66 C26 34 56 22 100 22 C144 22 174 34 176 66 C178 112 126 170 100 198 Z" fill="#000"/><g clip-path="url(#pk)" fill="#fff"><g transform="translate(42 164) rotate(-36) scale(0.84)"><rect x="-90" y="0" width="134" height="27"/><path d="M42 -6 C 90 -10 140 -14 166 -16 C 182 -17 188 -6 183 6 C 178 20 162 30 138 33 C 105 36 72 34 42 31 Z"/><rect x="68.5" y="-24" width="7" height="20"/><ellipse cx="72" cy="-32" rx="10" ry="13"/><rect x="94.5" y="-24" width="7" height="20"/><ellipse cx="98" cy="-32" rx="10" ry="13"/><rect x="120.5" y="-24" width="7" height="20"/><ellipse cx="124" cy="-32" rx="10" ry="13"/><rect x="146.5" y="-24" width="7" height="20"/><ellipse cx="150" cy="-32" rx="10" ry="13"/><g fill="#000"><circle cx="72" cy="-1.0" r="4.2"/><circle cx="98" cy="-2.0" r="4.2"/><circle cx="124" cy="-3.1" r="4.2"/><circle cx="150" cy="-4.1" r="4.2"/><rect x="40" y="-6" width="5" height="37"/></g><g stroke="#000" stroke-width="1.5"><line x1="-90" y1="5.0" x2="72" y2="-1.0"/><line x1="-90" y1="10.5" x2="98" y2="-2.0"/><line x1="-90" y1="16.0" x2="124" y2="-3.1"/><line x1="-90" y1="21.5" x2="150" y2="-4.1"/></g></g></g></svg><span class="lw-sh">t</span></div>
+      <div class="logo-music">MUSIC</div>
+    </div>
     <h1>David Oliver</h1>
     <p class="subtitle">Session Bassist &amp; Music Director</p>
     <p class="tagline">20+ years holding down the low end for conferences, worship services, recordings, and live events across the DC, Maryland, and Virginia area.</p>
@@ -325,7 +334,7 @@
   </section>
 
   <footer class="footer">
-    <p>&copy; <span id="year">2026</span> Moonshot Music &amp; Arts &middot; Silver Spring, MD &middot; <a href="mailto:david@moonshotconsultingdc.com">david@moonshotconsultingdc.com</a></p>
+    <p>&copy; <span id="year">2026</span> Moonshot Music &middot; Silver Spring, MD &middot; <a href="mailto:david@moonshotconsultingdc.com">david@moonshotconsultingdc.com</a></p>
   </footer>
 </div>
 
