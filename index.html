@@ -215,7 +215,10 @@
   .video-layout { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; }
   .video-wide { width: 100%; }
   .video { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--charcoal); }
-  .video-verticals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .video-verticals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  @media (max-width: 1100px) and (min-width: 881px) {
+    .video-verticals { grid-template-columns: repeat(2, 1fr); }
+  }
   .video-frame { position: relative; background: #000; }
   .ratio-wide { aspect-ratio: 16 / 9; }
   .ratio-tall { aspect-ratio: 9 / 16; }
@@ -645,6 +648,15 @@
               </button>
             </div>
             <div class="clip-meta"><span class="cat">YouTube Short</span><h3>Dawning Light 2026 at Grace Mosaic Church</h3><p><a href="https://youtube.com/shorts/KpdicIk11Bc" target="_blank" rel="noopener">Watch on YouTube</a></p></div>
+          </article>
+          <article class="video video-tall reveal">
+            <div class="video-frame ratio-tall">
+              <button class="video-poster" type="button" data-src="https://www.youtube-nocookie.com/embed/ZgOxkp4iz44?rel=0" data-title="Joy to the World, Live at Grace Mosaic Church" aria-label="Play video: Joy to the World, Live at Grace Mosaic Church">
+                <img src="media/yt-ZgOxkp4iz44-poster.jpg" width="720" height="1280" loading="lazy" alt="">
+                <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              </button>
+            </div>
+            <div class="clip-meta"><span class="cat">YouTube</span><h3>Joy to the World, Live at Grace Mosaic Church</h3><p><a href="https://youtu.be/ZgOxkp4iz44" target="_blank" rel="noopener">Watch on YouTube</a></p></div>
           </article>
         </div>
       </div>
