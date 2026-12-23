@@ -1,0 +1,17 @@
+name: Draft feed verification
+on:
+  push:
+    branches: ["draft/video-gallery-refactor"]
+    paths: [".github/workflows/draft-feed-check.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify static gallery
+        run: python3 scripts/render_videos.py --check
+      - name: Verify official public feed
+        run: python3 scripts/watch_youtube.py UCBE8aE6LSfgLVlP7cuzsqDw --snapshot
