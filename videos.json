@@ -1,0 +1,69 @@
+[
+  {
+    "platform": "youtube",
+    "id": "XW-PkYj5PzI",
+    "layout": "wide",
+    "title": "Bass & Drums Rhythm Section for Hire - DC, Maryland, Virginia",
+    "category": "YouTube · Full video",
+    "playerTitle": "Bass & Drums Rhythm Section for Hire - DC, Maryland, Virginia",
+    "ariaLabel": "Play video: Bass & Drums Rhythm Section for Hire - DC, Maryland, Virginia",
+    "url": "https://youtu.be/XW-PkYj5PzI",
+    "poster": "media/yt-XW-PkYj5PzI-poster-800.jpg",
+    "width": 1280,
+    "height": 720,
+    "srcset": "media/yt-XW-PkYj5PzI-poster-800.jpg 800w, media/yt-XW-PkYj5PzI-poster.jpg 1280w",
+    "sizes": "(max-width: 900px) 92vw, 680px"
+  },
+  {
+    "platform": "youtube",
+    "id": "-3fDsqeQGJ4",
+    "layout": "tall",
+    "title": "Bass + Drums for Hire | DC / MD / VA #Shorts",
+    "category": "YouTube Short",
+    "playerTitle": "Bass + Drums for Hire | DC / MD / VA #Shorts",
+    "ariaLabel": "Play video: Bass + Drums for Hire | DC / MD / VA #Shorts",
+    "url": "https://youtube.com/shorts/-3fDsqeQGJ4",
+    "poster": "media/yt--3fDsqeQGJ4-poster.jpg",
+    "width": 720,
+    "height": 1280
+  },
+  {
+    "platform": "tiktok",
+    "id": "7721135973291085069",
+    "layout": "tall",
+    "title": "Bass + drums rhythm section for hire in DC / MD / VA",
+    "category": "TikTok",
+    "playerTitle": "Bass + drums rhythm section for hire in DC / MD / VA (TikTok)",
+    "ariaLabel": "Play TikTok video: Bass + drums rhythm section for hire in DC / MD / VA",
+    "url": "https://www.tiktok.com/@onebassplayer1/video/7721135973291085069",
+    "poster": "media/tiktok-7721135973291085069-poster.jpg",
+    "width": 486,
+    "height": 648
+  },
+  {
+    "platform": "youtube",
+    "id": "KpdicIk11Bc",
+    "layout": "tall",
+    "title": "Dawning Light 2026 at Grace Mosaic Church",
+    "category": "YouTube Short",
+    "playerTitle": "Dawning Light 2026 at Grace Mosaic Church",
+    "ariaLabel": "Play video: Dawning Light 2026 at Grace Mosaic Church",
+    "url": "https://youtube.com/shorts/KpdicIk11Bc",
+    "poster": "media/yt-KpdicIk11Bc-poster.jpg",
+    "width": 720,
+    "height": 1280
+  },
+  {
+    "platform": "youtube",
+    "id": "ZgOxkp4iz44",
+    "layout": "tall",
+    "title": "Joy to the World, Live at Grace Mosaic Church",
+    "category": "YouTube",
+    "playerTitle": "Joy to the World, Live at Grace Mosaic Church",
+    "ariaLabel": "Play video: Joy to the World, Live at Grace Mosaic Church",
+    "url": "https://youtu.be/ZgOxkp4iz44",
+    "poster": "media/yt-ZgOxkp4iz44-poster.jpg",
+    "width": 720,
+    "height": 1280
+  }
+]
